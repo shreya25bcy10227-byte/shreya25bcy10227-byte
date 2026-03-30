@@ -1,4 +1,4 @@
-# Hi, I'm Shreya 
+# Hi, I'm S Shreya 
 
  B.Tech Student (1st Year)  
  Branch: [Cyber Security and Digital Forensics]  
@@ -21,4 +21,4 @@ I hope to develop strong coding skills and gain practical experience by building
 ---
 
 ## Fun Fact
-I believe consistency and curiosity are the keys to growth 🚀
+I believe consistency and curiosity are the keys to growth.
