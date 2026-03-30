@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Shreya 
 
-<!--
-**shreya25bcy10227-byte/shreya25bcy10227-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ B.Tech Student (1st Year)  
+ Branch: [Cyber Security and Digital Forensics]  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  About Me
+I am currently a first-year B.Tech student passionate about learning programming and building a strong foundation in technology.
+
+---
+
+## What I’m Learning
+I am exploring programming beyond Python and working on improving my problem-solving skills.
+
+---
+
+##  My Goal
+I hope to develop strong coding skills and gain practical experience by building real-world projects.
+
+---
+
+## Fun Fact
+I believe consistency and curiosity are the keys to growth 🚀
